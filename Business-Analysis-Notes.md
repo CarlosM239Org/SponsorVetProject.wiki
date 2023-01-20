@@ -108,3 +108,15 @@ Y warranty calls per unit within Z months after shipping.
 Reduce turnaround time to X hours on Y% of support calls
 
 # My Business Analysis
+Placeholder for what I did to prepare to create BRS
+My skills and abilities:
+I'm good at finding and using information from different sources like books, articles, and websites. I think about what information I need before I start looking for it and I make sure to check where the information came from. I can use the internet, like Google Scholar, and library resources to find information. I also get help from experts when I need it and make sure to get information from different sources to have a good understanding of the topic.
+
+Before I begin any research project, I take the time to think about the specific information and resources that are needed to help find a solution. I am skilled in collecting information from different sources such as books, articles, and websites.
+I also make sure to keep track of where all information comes from.
+
+Furthermore, I am able to find different kinds of information when needed. I know how to use the Internet to find information and evidence for research, including using Google Scholar and other academic resources. I am proficient in evaluating credibility and separating fact from fiction. I also know how to use libraries for research.
+
+In addition, I have taken action steps to enhance my information literacy skills, such as exploring library resources with an expert, learning about academic databases and how to use them, and getting help from my universities writing center to learn how to find and collect information. When it comes to research assignments, I make sure to gather information from multiple credible resources that support different views.
+
+All in all, my information literacy skills are very good. I have a solid understanding of the different sources available such as the Internet, Google Scholar and I have the ability to use Google Advanced Search and Power Searching with Google to access more resources. I am confident in my abilities when it comes to searching and collecting information and I consider myself an expert in this field.
