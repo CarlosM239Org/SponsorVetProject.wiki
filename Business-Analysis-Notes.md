@@ -1,6 +1,9 @@
 # Business Requirements Specification (BRS)
 A BRS is a document that details the requirements for a project or system from a business standpoint, it communicates stakeholders' needs and expectations to the development team to guarantee that the final product meets business objectives. It includes information such as goals, user needs, and acceptance criteria. It serves as a base for the development and ensures all stakeholders are aligned on the project's scope and objectives.
 
+#ok
+##lol
+
 # Reading Notes
 ## SWEBOKwiki [Business or Mission Analysis]
 Mission Analysis (MA) is part of the larger set of concept definition activities - the set of systems engineering  activities in which the problem space and the needs of the business or enterprise and stakeholders are closely examined. This occurs before any formal definition of the (SoI) is developed but may need to be revisited through the life cycle.
