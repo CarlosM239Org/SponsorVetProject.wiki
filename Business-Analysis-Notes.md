@@ -108,8 +108,8 @@ Y warranty calls per unit within Z months after shipping.
 Reduce turnaround time to X hours on Y% of support calls
 
 # My Business Analysis
-Placeholder for what I did to prepare to create BRS
-My skills and abilities:
+##Placeholder for what I did to prepare to create BRS
+##My skills and abilities:
 I'm good at finding and using information from different sources like books, articles, and websites. I think about what information I need before I start looking for it and I make sure to check where the information came from. I can use the internet, like Google Scholar, and library resources to find information. I also get help from experts when I need it and make sure to get information from different sources to have a good understanding of the topic.
 
 Before I begin any research project, I take the time to think about the specific information and resources that are needed to help find a solution. I am skilled in collecting information from different sources such as books, articles, and websites.
