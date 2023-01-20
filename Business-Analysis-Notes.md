@@ -24,6 +24,7 @@ link -- https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
 ## 29148-2018 6.2 Business or mission analysis process
 ## 29148-2018 8.2.2 BRS example outline
+
 ## 29148-2018 9.3 Business requirements specification (BRS) content
 
 ## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst 
