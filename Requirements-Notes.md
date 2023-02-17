@@ -48,7 +48,7 @@ If our primary users are Hispanic, the website shall attach a Spanish translatio
 My requirement specifies a new function, which is to attach a Spanish translation at the beginning of the record for all public records if the primary users are Hispanic, and to ensure that the translation is accurate and up-to-date. It is consistent with other requirements in the system, such as accessibility or translation requirements, and is easy to understand by all stakeholders involved in the software development process. The requirement can be modified if necessary, without requiring significant changes to the software system, such as if the business rule changes or if new constraints are added. Finally, the requirement can be objectively tested to determine whether it has been met, such as by reviewing system logs to ensure that the Spanish translations were accurately and automatically attached at the beginning of the records. Therefore, my requirement meets all of the criteria listed in ISO/IEC/IEEE 29148:2018 5.2.7.
 
 ## Requirements attributes
-Identification: The requirement will have a unique identifier that could be "WebReq001" or "SPAN001".
+Identification: The requirement will have a unique identifier that could be "SiteRequest1" or "SiteRequestn" where n can be any number.
 
 Stakeholder Priority: My requirements priority would be "High" since it relates to the primary users of the website and is therefore critical to the success of the project.
 
