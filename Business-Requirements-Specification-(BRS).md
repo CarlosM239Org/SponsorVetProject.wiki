@@ -106,10 +106,13 @@ Marketing Team: The Marketing Team will be responsible for promoting the applica
 End-users: The end-users are the customers who will be using the software application to plan sports group activities and gym activities.
 
 # 2. References
-https://github.com/CarlosM239Org/ArthrexProject/blob/main/Use%20Cases%20and%20Wireframe%20Diagram.pdf
-IEEE Computer Society. (2014). SWEBOK: Guide to the Software Engineering Body of Knowledge: Chapter 1 Software Engineering Overview. IEEE Standards Association.
-ISO/IEC/IEEE. (2018). Systems and software engineering -- Life cycle processes -- Requirements engineering (ISO/IEC/IEEE 29148:2018). https://ieeexplore.ieee.org/document/8450520
-ISO/IEC/IEEE. (2018). Systems and software engineering -- Life cycle processes -- Requirements engineering (ISO/IEC/IEEE 29148:2018) -- Part 2: Guidance for the application of ISO/IEC/IEEE 29148 (ISO/IEC/IEEE 29148-2018). https://ieeexplore.ieee.org/document/8450521
+(1) https://github.com/CarlosM239Org/ArthrexProject/blob/main/Use%20Cases%20and%20Wireframe%20Diagram.pdf
+(2) IEEE Computer Society. (2014). SWEBOK: Guide to the Software Engineering Body of Knowledge: Chapter 1 Software Engineering Overview. IEEE Standards 
+    Association.
+(3) ISO/IEC/IEEE. (2018). Systems and software engineering -- Life cycle processes -- Requirements engineering (ISO/IEC/IEEE 29148:2018). 
+    https://ieeexplore.ieee.org/document/8450520
+(4) ISO/IEC/IEEE. (2018). Systems and software engineering -- Life cycle processes -- Requirements engineering (ISO/IEC/IEEE 29148:2018) -- Part 2: 
+    Guidance for the application of ISO/IEC/IEEE 29148 (ISO/IEC/IEEE 29148-2018). https://ieeexplore.ieee.org/document/8450521
 
 # 3. Business Management Requirements
 ## 3.1 Business Environment:
