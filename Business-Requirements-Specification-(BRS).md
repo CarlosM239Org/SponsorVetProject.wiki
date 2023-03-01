@@ -59,8 +59,11 @@ o	6.4 Preliminary retirement concept
 
 o	8.1 Acronyms and abbreviations
 
+
+
 List of Figures:
 Figure 1. Wireframe for user interface navigation (open pdf link in 2. References)
+
 
 List of Tables:
 No tables present.
@@ -72,8 +75,7 @@ No tables present.
 
 
 
-# Title:
-Business Requirements Specification (BRS) for Local Sports and Gym Activity Planning Social Application Meetup
+# Business Requirements Specification (BRS) for Local Sports and Gym Activity Planning Social Application Meetup
 
 Revision #1
 
