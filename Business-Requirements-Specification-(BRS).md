@@ -2,8 +2,11 @@ Table of Contents
 •	1. Introduction
 
 o	1.1 Business purpose
+
 o	1.2 Business scope
+
 o	1.3 Business overview
+
 o	1.4 Definitions
 o	1.5 Major stakeholders
 •	2. References
