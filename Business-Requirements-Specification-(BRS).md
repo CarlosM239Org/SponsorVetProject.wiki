@@ -8,30 +8,55 @@ o	1.2 Business scope
 o	1.3 Business overview
 
 o	1.4 Definitions
+
 o	1.5 Major stakeholders
+
 •	2. References
+
 •	3. Business management requirements
+
 o	3.1 Business environment
+
 o	3.2 Mission, goals, and objectives
+
 o	3.3 Business model
+
 o	3.4 Information environment 
+
 •	4. Business operational requirements
+
 o	4.1 Business processes
+
 o	4.2 Business operational policies and rules
+
 o	4.3 Business operational constraints
+
 o	4.4 Business operational modes
+
 o	4.5 Business operational quality
+
 o	4.6 Business structure
+
 •	5. Preliminary operational concept of proposed system
+
 o	5.1 Preliminary operational concept 
+
 o	5.2 Preliminary operational scenarios
+
 •	6. Other preliminary life-cycle concepts
+
 o	6.1 Preliminary acquisition concept
+
 o	6.2 Preliminary deployment concept
+
 o	6.3 Preliminary support concept
+
 o	6.4 Preliminary retirement concept
+
 •	7. Project Constraints
+
 •	8. Appendix
+
 o	8.1 Acronyms and abbreviations
 
 List of Figures:
