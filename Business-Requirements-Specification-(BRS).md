@@ -144,6 +144,30 @@ The Meetup software will enable users to create events, invite others, and organ
 
 ## 4.2 Business Operational Policies and Rules:
 
+Business Rules:
+1.
+The software application must provide real-time notifications to keep users updated about their events and activities. The purpose of the notifications is to provide users with up-to-date information about their events and activities. The notifications should be customizable and easy to manage. The application should be able to send notifications in real-time to users' devices.
+
+Business Requirements:
+1.1
+When an event is created or updated, the notification system must send a real-time notification to the event creator and participants on their registered devices, informing them of the changes made to the event. The notification message should include the name of the event, the date and time of the event, and the type of change made. This requirement is needed to keep users informed about changes made to events they are interested in, which helps them plan their schedules more effectively and reduces the risk of missed events or misunderstandings.
+
+1.2
+The user interface must allow users to customize their notification preferences, specifying the types of notifications they wish to receive, the frequency of notifications, and the devices on which notifications should be sent. Users should also have the option to mute notifications or turn them off completely. This requirement is needed to give users control over their notification settings, allowing them to receive only relevant notifications and reducing the risk of notification overload or user frustration.
+
+1.3
+When a notification is sent, the notification system must ensure that it complies with all relevant privacy laws and regulations. The system should also encrypt sensitive data to protect it from unauthorized access or theft. This requirement is needed to ensure that users' privacy is protected and that their sensitive information is not compromised or misused. Compliance with privacy laws and regulations is also necessary to avoid legal consequences.
+
+1.4
+The notification system must be able to handle a large volume of notifications without any delay or interruption. The system should be scalable, allowing it to accommodate an increasing number of users and events. This requirement is needed to ensure that notifications are sent promptly and reliably, even during peak usage times. A reliable and scalable notification system is essential for user satisfaction and engagement.
+
+1.5
+The user interface must display notifications in a clear and concise manner, allowing users to quickly and easily view and manage their notifications. Users should also be able to filter notifications based on specific criteria, such as event type or date. This requirement is needed to ensure that users can quickly and easily access their notifications and that the notifications are organized in a manner that is easy to understand. An intuitive and user-friendly notification interface is necessary for good user experience and engagement.
+
+1.6
+The notification system must be reliable and secure, ensuring that notifications are sent only to the intended recipients and are not intercepted or manipulated by unauthorized parties. The system should also be able to detect and respond to any errors or failures in the notification process, such as delivery failures or network errors. This requirement is needed to prevent unauthorized access or manipulation of notifications, which can lead to security breaches or other undesirable outcomes. A reliable and secure notification system is necessary for user trust and confidence in the application.
+
+recap:
 The company will ensure that all events and activities listed on the Meetup application comply with relevant regulations and policies. This includes policies regarding safety, legal requirements, and user-generated content. The company will also have a system in place to moderate user-generated content to prevent inappropriate or offensive content from being posted on the platform.
 
 ## 4.3 Business Operational Constraints:
