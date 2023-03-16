@@ -10,7 +10,7 @@ Marketing Team: Cynthia Charneco who is tasked with promoting the application an
 End-users: The customers who will use the software to find sports or gym activity groups.
 
 ## User Characteristics
-Active individuals interested in participating in sports or gym activities with a group in their area.
+Users are active individuals interested in participating in sports or gym activities with a group in their area.
 Users might have varying levels of education, experience, and technical expertise.
 Some users may have disabilities that impact their interaction with the app, making accessibility features important.
 
