@@ -1,9 +1,14 @@
 ## General Techniques
 Interviews: Having casual chats with stakeholders to learn about what they need, what they're looking for, and their likes and dislikes.
+
 Scenarios: Making up relatable situations or stories that show how people would use the system, helping stakeholders picture how it works and spot any issues or ways to make it better.
+
 Prototyping: Creating an early version of the system or parts of it to let stakeholders see how the final product might look and work, and to get their input on how to fine-tune it.
+
 Surveys and questionnaires: Sending out written or online forms to quickly collect info from lots of stakeholders.
+
 Workshops and focus groups: Getting a bunch of stakeholders together to talk and brainstorm about ideas, requirements, and possible solutions in a friendly, cooperative setting.
+
 Document analysis: Looking through existing paperwork, like project reports, user guides, or research on competitors, to find useful info for the project.
 
 ## Examples of Stakeholders
