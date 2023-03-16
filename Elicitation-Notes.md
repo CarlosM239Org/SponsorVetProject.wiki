@@ -30,4 +30,5 @@ Existing systems: Checking out how things work now to find weaknesses and spots 
 Market research: Gathering information on competitors, trends, and customer preferences to inform the requirements.
 Regulatory requirements: Knowing the laws and rules that might impact the system's needs.
 
+link to User Characteristics page:
 https://github.com/CarlosM239Org/SponsorVetProject/wiki/User-Characteristics
