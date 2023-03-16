@@ -1,8 +1,12 @@
 ## Stakeholders
 Project Sponsor: David Williams Charneco, supervises the entire project and ensures alignment with the company's goals.
+
 Project Manager: Kyle Thomas, manages the project timeline, budget, and resources.
-Development Team: Responsible for developing and implementing the software application.
-Marketing Team: Tasked with promoting the application and attracting new users.
+
+Development Team: David Williams Charneco, and 3rd party developers who are responsible for developing and implementing the software application.
+
+Marketing Team: Cynthia Charneco who is tasked with promoting the application and attracting new users.
+
 End-users: The customers who will use the software to find sports or gym activity groups.
 
 ## User Characteristics
