@@ -29,3 +29,5 @@ Stakeholders: Individuals or groups who care about the project and can offer hel
 Existing systems: Checking out how things work now to find weaknesses and spots that could be better.
 Market research: Gathering information on competitors, trends, and customer preferences to inform the requirements.
 Regulatory requirements: Knowing the laws and rules that might impact the system's needs.
+
+https://github.com/CarlosM239Org/SponsorVetProject/wiki/User-Characteristics
