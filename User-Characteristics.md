@@ -11,7 +11,7 @@ End-users: The customers who will use the software to find sports or gym activit
 
 ## User Characteristics
 Users are active individuals interested in participating in sports or gym activities with a group in their area.
-Users might have varying levels of education, experience, and technical expertise.
+Users might have different levels of education, and experience in sports or performing exercises.
 Some users may have disabilities that impact their interaction with the app, making accessibility features important.
 
 ## Elicitation Plan
