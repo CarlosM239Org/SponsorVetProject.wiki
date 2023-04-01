@@ -32,3 +32,5 @@ Regulatory requirements: Knowing the laws and rules that might impact the system
 
 link to User Characteristics page:
 https://github.com/CarlosM239Org/SponsorVetProject/wiki/User-Characteristics
+
+# Use Cases
