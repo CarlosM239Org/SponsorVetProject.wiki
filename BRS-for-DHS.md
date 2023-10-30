@@ -82,31 +82,38 @@ Revision #1
 # 1. Introduction
 ## 1.1 Business Purpose:
 
-The purpose of this Business Requirements Specification is to document the specific requirements for the development of a new software application that will enhance the user interface and user experience of the existing Meetup application. The document aims to describe the scope of the project, identify the major stakeholders, and provide an overview of the business and its environment.
+The purpose of this Business Requirements Specification is to document the specific requirements for the development of a new web application intended to aid Homeland Security Investigations in their mission against human trafficking. This application will automate the process of gathering and organizing critical information from open-source websites, particularly focusing on the Property Appraiser, Tax Collector, and Clerk of the Court sections. The document aims to describe the scope of the project, identify the major stakeholders, and provide an overview of the operation and its environment. It will cover the functionality that allows Clint's team to upload data into the program, initiating the web crawling/scraping process to extract relevant information. This project is principally targeting the counties of Lee, Collier, Charlotte, Hendry, and Glades, aiming to expedite the recovery of resources and enhance criminal analysis efficiency for the Homeland Security Investigations team, while offering students invaluable hands-on experience in translating theoretical knowledge into practical, societal solutions.
 
 ## 1.2 Business Scope:
 
-The project aims to design a mobile application that will improve the user interface and experience of the Meetup application. The application will allow users to plan sports group activities and gym activities in a more efficient and effective manner. Additionally, the application aims to help the company increase its user base, monitor key performance indicators, and make informed business decisions.
+The project aims to design a web application to assist Homeland Security Investigations in identifying individuals involved in human trafficking. The application will automate the gathering and organization of crucial information from open-source websites, specifically focusing on the Property Appraiser, Tax Collector, and Clerk of the Court sections. Additionally, this project seeks to support the DHS team by allowing data uploads to initiate a web-scraping process for extracting relevant information. The targeted counties, in priority order, are Lee, Collier, Charlotte, Hendry, and Glades. The application will facilitate a faster recovery of resources, enhance criminal analysis efficiency, and provide a real-world application challenge for the students involved.
 
 ## 1.3 Business Overview:
 
-Meetup is a social platform that connects people locally to plan sports group activities and gym activities. The application allows users to create events, invite others, and organize activities. The company operates within the United States and appeals to fitness enthusiasts and sports lovers.
+Homeland Security Investigations (HSI) is a critical arm of the U.S. Department of Homeland Security, dedicated to investigating criminal activities, including human trafficking. The mission of HSI is to protect the United States and uphold public safety by targeting the people, money, and materials that support illegal activities. The operations environment involves working closely with other federal, state, local, and international agencies to ensure a unified effort in combating criminal networks. This particular project arises from the need to enhance HSI's efficiency and effectiveness in gathering crucial information related to human trafficking from open-source websites. While the project introduces a web application as a tool for assisting HSI, the overarching objective remains rooted in aiding the broader mission of ensuring public safety and justice.
 
 ## 1.4 Definitions:
 
-Mobile application: A software application designed to operate on mobile devices, such as smartphones and tablets.
-User interface: The graphical user interface (GUI) of an application, including its design, layout, and visual elements.
-User experience (UX): The overall experience of a user when interacting with an application, including ease of use, satisfaction, and efficiency.
+Web Application: A software application accessed through web browsers over a network, designed to automate the process of gathering and organizing information from open-source websites for Homeland Security Investigations.
+
+Web Scraping: The automated process of visiting, exploring, and extracting data from websites to gather relevant information.
+
+User Interface: The space where interactions between humans and the web application occur, enabling the upload of data and initiation of the web crawling/scraping process.
+
+User Experience (UX): The overall experience of a user when interacting with the web application, including ease of use, satisfaction, and the efficiency of the data retrieval and organization process.
+
+Cloud Server: A virtual server that operates in a cloud computing environment, used for hosting the web application and managing the data processing and storage.
+
 ## 1.5 Major Stakeholders:
 
-Project Sponsor: David Williams Charneco oversees supervising the entire project and ensuring that it is in accordance with the company's goals.
-Project Manager: The Project Manager Kyle Thomas is responsible for managing the project timeline, budget, and resources.
-Development Team: The Development Team will be responsible for the development and implementation of the software application.
-Marketing Team: The Marketing Team will be responsible for promoting the application and attracting new users.
-End-users: The end-users are the customers who will be using the software application to plan sports group activities and gym activities.
+Project Sponsor/Manager: Clinton A Thompson, a Criminal Analyst from Homeland Security Investigations, is both the sponsor and the project manager overseeing the entire project to ensure it aligns with the mission of combating human trafficking and adheres to the project timeline, budget, and resources.
 
-# 2. References
-(1) https://github.com/CarlosM239Org/ArthrexProject/blob/main/Use%20Cases%20and%20Wireframe%20Diagram.pdf
+Development Team: The Development Team consists of Carlos Medina, Dirk Johnson, Caleb Blackburn, and Angel Santiago Lopez, who will be responsible for the development and implementation of the web application. This includes creating the web scraping processes and the user interface that allows data upload and extraction of relevant information from targeted open-source websites.
+
+End-users: The primary end-users will be Clinton A Thompson and other analysts from the Department of Homeland Security Investigations who will utilize the web application to automate the process of gathering and organizing crucial information for human trafficking investigations.
+
+# 2. References (left off here)
+(1) https://github.com/CarlosM239Org/ArthrexProject/blob/main/Use%20Cases%20and%20Wireframe%20Diagram.pdf     
 
 (2) IEEE Computer Society. (2014). SWEBOK: Guide to the Software Engineering Body of Knowledge: Chapter 1 Software Engineering Overview. IEEE Standards 
     Association.
