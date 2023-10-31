@@ -124,32 +124,30 @@ End-users: The primary end-users will be Clinton A Thompson and other analysts f
 (4) ISO/IEC/IEEE. (2018). Systems and software engineering -- Life cycle processes -- Requirements engineering (ISO/IEC/IEEE 29148:2018) -- Part 2: 
     Guidance for the application of ISO/IEC/IEEE 29148 (ISO/IEC/IEEE 29148-2018). https://ieeexplore.ieee.org/document/8450521
 
+
 # 3. Business Management Requirements
+
 ## 3.1 Business Environment:
-Meetup functions in an immensely competitive landscape marked by swift technological advancements, dynamic customer demands, and legal obligations. The corporation runs its operations within the United States and is accountable to comply with regulations at the federal, state, and local levels.
-
-
-
-
+The project operates under the auspices of Homeland Security Investigations (HSI), a principal entity focused on various criminal activities, including human trafficking. While the environment is marked by the urgency and precision of information required for investigative actions, the operations must also adhere to federal laws and regulations concerning data gathering and privacy.
 
 ## 3.2 Mission, Goals, and Objectives:
 
-The mission of Meetup is to connect people locally and facilitate the planning of sports group activities and gym activities. The company's goals and objectives include:
+The mission of this project is to assist Homeland Security Investigations by identifying assets tied to individuals involved in human trafficking. The primary goals and objectives include:
 
-Enhancing the user interface and user experience of the application to increase user Happiness.
-Attracting new users to expand the user base.
-Enhancing the effectiveness of the organizational workflows for superior customer service.
+Automating the process of gathering and organizing asset-related information from open-source websites based on the list of names provided by HSI.
+Enhancing the efficiency of asset analysis through structured data.
+
 ## 3.3 Business Model:
+The project operates in collaboration with Homeland Security Investigations, and the development team. The focus is on creating a web application that assists criminal analysts in efficiently locating assets tied to names flagged for involvement in human trafficking.
 
-Meetup operates using a business to customer model. The company provides a platform for users to plan sports group activities and gym activities. Revenue is generated through a combination of charging fees for premium features and advertising.
 ## 3.4 Information environment:
-Meetup heavily relies on technology to facilitate its platform for users to create events, invite others, and coordinate activities related to sports and gym activities. The company employs various software applications to manage its resources and provide a seamless user experience. A new software application is planned to integrate with Meetup's existing systems, which will enable users to effortlessly create, join, and organize activities. The aim is to enhance user satisfaction and engagement by leveraging technology to improve the overall event organizing and participation experience. 
+The project harnesses advanced web scraping tools and cloud computing technologies. The web application is designed to allow HSI analysts to input specific names, triggering a web scraping process that extracts asset-related information from targeted open-source websites. The goal is to provide an efficient, structured, and accurate data gathering tool for HSI in their investigative undertakings.
 
 # 4. Business Operational Requirements
 ## 4.1 Business Processes:
-The Meetup software will enable users to create events, invite others, and organize activities related to sports and gym activities. The application will also provide a search feature that allows users to look for events and activities in their local area based on different parameters such as location, date, and type of activity.
+Upon receiving the list of names from Homeland Security Investigations, the web application allows analysts to input these names. The system then initiates the web scraping process, extracting relevant asset information from open-source websites. The application organizes this data for easy analysis, streamlining the process of identifying assets tied to individuals flagged for human trafficking involvement.
 
-## 4.2 Business Operational Policies and Rules:
+## 4.2 Business Operational Policies and Rules: (left off here)
 
 Business Rules:
 
